@@ -1,2 +1,8 @@
-# ascii-fish-tank
-A tiny Python script that simulates an ASCII fish swimming across your terminal.
+# ASCII Fish Tank
+
+A cozy terminal pet for your terminal workshop.
+
+## Usage
+```bash
+python fish.py
+```
